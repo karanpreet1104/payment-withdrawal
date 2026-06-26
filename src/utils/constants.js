@@ -1,0 +1,24 @@
+const USER_STATUS = {
+    ACTIVE: "ACTIVE",
+    BLOCKED: "BLOCKED",
+};
+const WITHDRAWAL_STATUS = {
+    PENDING: "PENDING",
+    PROCESSING: "PROCESSING",
+    SUCCESS: "SUCCESS",
+    FAILED: "FAILED",
+};
+const TRANSACTION_TYPE = {
+    DEPOSIT: "DEPOSIT",
+    WITHDRAWAL: "WITHDRAWAL",
+};
+const CURRENCY = {
+    INR: "INR",
+};
+
+module.exports = {
+    USER_STATUS,
+    WITHDRAWAL_STATUS,
+    TRANSACTION_TYPE,
+    CURRENCY,
+};
